@@ -8,6 +8,7 @@ import ProjectsView from './components/ProjectsView';
 import CollectionDetailView from './components/CollectionDetailView';
 import ServicesView from './components/ServicesView';
 import SaleView from './components/SaleView';
+import WordPressExportView from './components/WordPressExportView';
 import FloatingContactButtons from './components/FloatingContactButtons';
 import { LanguageProvider } from './context/LanguageContext';
 import { motion, AnimatePresence } from 'motion/react';
@@ -58,6 +59,8 @@ export default function App() {
                   <Route path="/sale" element={<SaleView />} />
                   <Route path="/uu-dai" element={<SaleView />} />
                   <Route path="/bao-gia" element={<SaleView />} />
+                  <Route path="/wordpress" element={<WordPressExportView />} />
+                  <Route path="/export-wordpress" element={<WordPressExportView />} />
                   {/* Fallback to Home */}
                   <Route path="*" element={<HomeView onNavigateToTab={() => {}} />} />
                 </Routes>

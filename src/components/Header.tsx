@@ -145,6 +145,15 @@ export default function Header({ currentTab, onTabChange }: HeaderProps) {
           >
             {t.requestQuote}
           </button>
+
+          {/* WordPress HTML Export Button */}
+          <button 
+            onClick={() => handleNavClick('/wordpress', 'wordpress')}
+            className="ml-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2 rounded-full text-xs font-bold shadow-md transition-all duration-200 cursor-pointer flex items-center gap-1"
+            title="Lấy mã HTML+CSS cho WordPress"
+          >
+            <span>Xuất WordPress</span>
+          </button>
         </nav>
 
         {/* Mobile menu & language button */}
@@ -248,6 +257,12 @@ export default function Header({ currentTab, onTabChange }: HeaderProps) {
               className="w-full text-center bg-[#FF5A00] text-white py-3 rounded-lg font-bold shadow-sm"
             >
               {t.requestQuote}
+            </button>
+            <button
+              onClick={() => handleNavClick('/wordpress', 'wordpress')}
+              className="w-full text-center bg-emerald-600 text-white py-2.5 rounded-lg font-bold shadow-sm text-sm"
+            >
+              📋 Lấy Mã HTML + CSS Cho WordPress
             </button>
             <div className="pt-3 border-t border-gray-200 mt-2 text-xs text-gray-500 space-y-1">
               <a 
